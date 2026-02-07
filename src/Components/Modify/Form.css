@@ -1,0 +1,208 @@
+.header{
+    font-size: 50px;
+    display: flex;
+    justify-content: center;
+    color:red;
+    font-weight: 700;
+    background-color: white;
+    height: 59px;
+    padding: 20px;
+}
+.container{
+    border: 1px solid white;
+    width: 400px;
+    height: 382px;
+    align-items: center;
+    background-color: white;
+    border-radius: 15px;
+    padding: 50px;
+    max-width: 90%;
+    padding-bottom: 110px;
+}
+.whole{
+background:#eceaea;
+min-height: 100vh;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+.secondHeader{
+    color: red;
+    font-size: 35px;
+    border: 1px solid white;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    background-color: white;
+    font-weight: 700;
+}
+.form{
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+}
+.inputs label{
+    font-size: 20px;
+    font-weight: 600;
+}
+.input inputs input{
+    color: gray;
+}
+.theReal{
+    background-color: #eaeaea;
+    min-height : 100vh;
+}
+.secLine{
+    border: 1px solid red;
+    width: 180px;
+    padding: 3px;
+    border-radius: 15px;
+    background-color: red;
+}
+.secHeader{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+#item{
+    border: 1px solid gray;
+    background-color: rgb(236, 232, 232);
+    border: 1px solid rgb(236, 232, 232);
+    padding: 8px;
+    border-radius: 5px;
+}
+#price {
+    border: 1px solid gray;
+    background-color: rgb(236, 232, 232);
+    border: 1px solid rgb(236, 232, 232);
+    padding: 8px;
+    border-radius: 5px;
+}
+
+#type {
+    border: 1px solid gray;
+    background-color: rgb(236, 232, 232);
+    border: 1px solid rgb(236, 232, 232);
+    padding: 8px;
+    border-radius: 5px;
+}
+#des{
+    border: 1px solid gray;
+    background-color: rgb(236, 232, 232);
+    padding: 8px;
+    border-radius: 5px;
+    outline: none;
+    border: none;
+}
+.input{
+    display: flex;
+    flex-direction: column;
+    gap: 19px;
+}
+
+.input input{
+    background-color: rgb(236, 232, 232);
+    border: 1px solid rgb(236, 232, 232);
+    background: transparent;
+    border: none;
+    outline: none;
+    color: black;
+}
+.button{
+    color: white;
+    font-size: 30px;
+    border: 1px solid white;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    background-color: red;
+    font-weight: 700;
+    width: 155px;
+    cursor: pointer;
+    flex-direction:row;
+    margin-left: 120px;
+    padding: 10px;
+}
+.textarea{
+    border: 1px solid rgb(236, 232, 232);
+    background-color: rgb(236, 232, 232);
+    outline: none;
+    color: black;
+}
+.showStatus{
+    background-color: white;
+    border-radius: 15px;
+    padding: 20px;    
+    width: 450px;
+    margin-top: 70px;
+    max-width: 90%;
+    font-size: 25px;
+    font-weight: 700;
+    color: rgb(251, 48, 48);
+    margin-left: auto;
+    margin-right: auto;
+}
+.totalT{
+    color: red;
+}
+.viewForm{
+    border: 1px solid white;
+    width: 800px;
+    min-height: 382px;
+    align-items: center;
+    background-color: white;
+    border-radius: 15px;
+    padding: 40px;
+    max-width: 90%;
+    padding-bottom: 110px;
+    margin-left: auto;
+    margin-right: auto;
+    
+}
+.viewForm h2{
+    font-size: 40px;
+    display: flex;
+    justify-content: center;
+    color: red;
+    max-width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+}
+.last{
+    height: 90px;
+}
+.expenseLedger{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    gap: 25px;
+}
+.sName{
+    color: rgb(197, 99, 99);
+    font-size: 18px;
+    font-weight: 600;
+}
+.expenseRow{
+    display: flex;
+    flex-direction: row;
+    gap: 60px;
+    border-bottom: 1px solid #e5e5e5;
+    padding-bottom: 20px;
+}
+.deletebtn {
+    padding: 6px 10px;
+    border-radius: 10px;
+    border: 1px solid red;
+    color: white;
+    background-color: red;
+    cursor: pointer;
+    font-weight: 300;
+}
+.no{
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    font-weight: 600;
+    color: gray;
+}
